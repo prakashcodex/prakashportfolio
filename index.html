@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary SEO Meta Tags -->
+    <title>Prakash Kumar | Web Developer & AI Enthusiast</title>
+    <meta name="description" content="Personal portfolio of Prakash Kumar, a passionate Web Developer, AI Enthusiast, and BCA Student from Bihar, India. Explore my projects, skills, and learning journey. Ready to collaborate!">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Prakash Kumar | Web Developer & AI Enthusiast">
+    <meta property="og:description" content="Personal portfolio of Prakash Kumar, showcasing modern web design, software development skills, and AI engineering projects.">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Prakash Kumar | Web Developer & AI Enthusiast">
+    <meta property="twitter:description" content="Explore Prakash Kumar's projects, technical skills, and tech-journey as a BCA student and future entrepreneur.">
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font & Icon Dependencies -->
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.344.0/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+
+    <!-- ==========================================
+         STICKY GLASS-NAVIGATION HEADER
+         ========================================== -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#hero" class="brand-logo" id="logo-link">
+                <span class="logo-bracket">&lt;</span> Prakash <span class="logo-accent">Codex</span> <span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <!-- Mobile Hamburger Toggle -->
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation" aria-expanded="false">
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#education" class="nav-link">Journey</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link btn-nav-contact">Let's Talk</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         HERO SECTION WITH CANVAS BACKGROUND
+         ========================================== -->
+    <section id="hero" class="hero-section">
+        <!-- Interactive Particle Canvas -->
+        <canvas id="particles-canvas"></canvas>
+
+        <div class="container hero-grid">
+            <!-- Hero Description Column -->
+            <div class="hero-content reveal-left">
+                <!-- Location & Open Status Badges -->
+                <div class="hero-badges">
+                    <span class="glow-badge">
+                        <i data-lucide="map-pin" class="badge-icon"></i> Bihar, India
+                    </span>
+                    <span class="glow-badge success-badge">
+                        <span class="status-indicator"></span> Open to Internships & Projects
+                    </span>
+                </div>
+
+                <h1 class="hero-title">
+                    Hi, I'm <br>
+                    <span class="gradient-text hero-name">Prakash Kumar</span>
+                </h1>
+
+                <!-- Typewriter Title Looping Target -->
+                <div class="hero-typing-wrap">
+                    <span class="typing-static">I am a </span>
+                    <span id="typing-text" class="gradient-text-alt typing-dynamic" data-words='["Web Developer", "AI Enthusiast", "BCA Student", "Future Entrepreneur"]'>Web Developer</span>
+                    <span class="typing-cursor">|</span>
+                </div>
+
+                <p class="hero-desc">
+                    🚀 Building high-performance digital solutions through modern technology, innovation, and continuous daily learning.
+                </p>
+
+                <!-- Mission Glass Card -->
+                <div class="glass-card mission-card">
+                    <div class="mission-header">
+                        <i data-lucide="target" class="mission-icon"></i>
+                        <h3>My Core Mission</h3>
+                    </div>
+                    <p>To create impactful digital products, master emerging AI technologies, and build robust software solutions that solve real-world problems.</p>
+                </div>
+
+                <div class="hero-ctas">
+                    <a href="#projects" class="btn btn-primary" id="cta-projects">
+                        View Projects <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary" id="cta-contact">
+                        Contact Me <i data-lucide="message-square"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Hero IDE Code Simulation Column -->
+            <div class="hero-graphics reveal-right">
+                <div class="ide-container glass-card">
+                    <div class="ide-header">
+                        <div class="ide-dots">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                        </div>
+                        <div class="ide-tab">
+                            <i data-lucide="file-code" class="tab-icon"></i> developer.js
+                        </div>
+                    </div>
+                    <div class="ide-body">
+                        <div class="line-numbers">
+                            <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span>
+                        </div>
+                        <pre class="code-content"><code><span class="code-keyword">const</span> <span class="code-name">developer</span> = {
+  name: <span class="code-string">"Prakash Kumar"</span>,
+  education: <span class="code-string">"BCA Undergraduate"</span>,
+  location: <span class="code-string">"Bihar, India"</span>,
+  skills: [
+    <span class="code-string">"Web Development"</span>,
+    <span class="code-string">"AI Prompt Engineering"</span>,
+    <span class="code-string">"Database Design"</span>
+  ],
+  mindset: <span class="code-string">"Continuous Growth"</span>,
+  motto: <span class="code-string">"Consistency over motivation"</span>,
+  future: <span class="code-string">"Technology Entrepreneur"</span>
+};</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         ABOUT ME & CORE VALUES SECTION
+         ========================================== -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-title-wrap reveal">
+                <span class="section-subtitle">Get to know me</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+
+            <div class="about-grid">
+                <!-- Profile Photo Column in Glowing Circle Frame -->
+                <div class="about-image-wrap reveal-left">
+                    <div class="profile-image-container">
+                        <div class="profile-image-frame">
+                            <img src="assets/profile.jpg" alt="Prakash Kumar Profile" class="profile-img">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text Bio Column -->
+                <div class="about-bio-wrap reveal">
+                    <h3 class="about-greeting">Hello, I'm Prakash Kumar</h3>
+                    <p class="about-bio-text">
+                        I am a dedicated **BCA (Bachelor of Computer Applications)** student and passionate **Web Developer** based in Bihar, India. I thrive on translating abstract ideas into gorgeous, interactive digital products that are responsive, accessible, and performant.
+                    </p>
+                    <p class="about-bio-text">
+                        My development journey is driven by intense curiosity about how digital products operate. Since typing my first line of code, I've committed to polishing my engineering craft daily. I focus on creating value, building digital solutions, and understanding the potential of artificial intelligence.
+                    </p>
+                    <p class="about-bio-text">
+                        Looking ahead, my ultimate vision is to scale heights as a tech entrepreneur by launching innovative, tech-enabled businesses that serve and empower millions of people.
+                    </p>
+                </div>
+
+                <!-- Bio Cards Stack Column -->
+                <div class="about-highlights-wrap reveal-right">
+                    <div class="glass-card bio-stat-card">
+                        <i data-lucide="gem" class="stat-icon pink-glow"></i>
+                        <div>
+                            <h4>BCA Student</h4>
+                            <p>Lalit Narayan Mishra College of Business Management (2024-2027)</p>
+                        </div>
+                    </div>
+                    <div class="glass-card bio-stat-card">
+                        <i data-lucide="zap" class="stat-icon cyan-glow"></i>
+                        <div>
+                            <h4>AI Enthusiast</h4>
+                            <p>Utilizing LLMs, Prompt Engineering, and automation workflows</p>
+                        </div>
+                    </div>
+                    <div class="glass-card bio-stat-card">
+                        <i data-lucide="compass" class="stat-icon indigo-glow"></i>
+                        <div>
+                            <h4>Visionary Mindset</h4>
+                            <p>Passionate about leadership, startups, and entrepreneurship</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Core Values Sub-Grid -->
+            <div class="values-container">
+                <h3 class="values-heading reveal">My Core Pillars</h3>
+                <div class="values-grid">
+                    <!-- Value 1 -->
+                    <div class="glass-card value-card reveal delay-1">
+                        <div class="value-icon-wrap violet-bg">
+                            <i data-lucide="trending-up" class="value-icon"></i>
+                        </div>
+                        <h4 class="value-title">Growth Mindset</h4>
+                        <p class="value-desc">Embracing challenges as opportunities. Dedicated to lifelong learning and constant feedback loop improvement.</p>
+                    </div>
+
+                    <!-- Value 2 -->
+                    <div class="glass-card value-card reveal delay-2">
+                        <div class="value-icon-wrap cyan-bg">
+                            <i data-lucide="calendar" class="value-icon"></i>
+                        </div>
+                        <h4 class="value-title">Discipline</h4>
+                        <p class="value-desc">Focusing on standard daily routines. Believing in consistency over intermittent motivation to achieve high goals.</p>
+                    </div>
+
+                    <!-- Value 3 -->
+                    <div class="glass-card value-card reveal delay-3">
+                        <div class="value-icon-wrap rose-bg">
+                            <i data-lucide="lightbulb" class="value-icon"></i>
+                        </div>
+                        <h4 class="value-title">Innovation</h4>
+                        <p class="value-desc">Thinking outside the boundaries. Transforming abstract ideas into production-ready software solutions.</p>
+                    </div>
+
+                    <!-- Value 4 -->
+                    <div class="glass-card value-card reveal delay-4">
+                        <div class="value-icon-wrap orange-bg">
+                            <i data-lucide="cpu" class="value-icon"></i>
+                        </div>
+                        <h4 class="value-title">Problem Solving</h4>
+                        <p class="value-desc">Deconstructing massive bottlenecks into manageable logic. Designing solutions that produce real-world value.</p>
+                    </div>
+
+                    <!-- Value 5 -->
+                    <div class="glass-card value-card reveal delay-5">
+                        <div class="value-icon-wrap green-bg">
+                            <i data-lucide="users" class="value-icon"></i>
+                        </div>
+                        <h4 class="value-title">Leadership</h4>
+                        <p class="value-desc">Inspiring team alignment, taking full ownership, and empowering peers to collaborate and build better.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         TECHNICAL SKILLS SECTION
+         ========================================== -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <div class="section-title-wrap reveal">
+                <span class="section-subtitle">What I bring to the table</span>
+                <h2 class="section-title">Technical Skills</h2>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Skill Category 1: Frontend -->
+                <div class="glass-card skill-cat-card reveal delay-1">
+                    <div class="skill-cat-header">
+                        <i data-lucide="monitor" class="skill-cat-icon cyan-text"></i>
+                        <h3>Frontend Development</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info"><span>HTML5</span><span>95%</span></div>
+                            <div class="skill-progress-bar"><div class="skill-progress cyan-glow" style="width: 95%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>CSS3</span><span>90%</span></div>
+                            <div class="skill-progress-bar"><div class="skill-progress cyan-glow" style="width: 90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>JavaScript</span><span>85%</span></div>
+                            <div class="skill-progress-bar"><div class="skill-progress cyan-glow" style="width: 85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>Responsive Web Design</span><span>95%</span></div>
+                            <div class="skill-progress-bar"><div class="skill-progress cyan-glow" style="width: 95%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>Bootstrap</span><span>85%</span></div>
+                            <div class="skill-progress-bar"><div class="skill-progress cyan-glow" style="width: 85%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill Category 2: Programming & Database -->
+                <div class="glass-card skill-cat-card reveal delay-2">
+                    <div class="skill-cat-header">
+                        <i data-lucide="database" class="skill-cat-icon violet-text"></i>
+                        <h3>Programming & Database</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info"><span>JavaScript (ES6+)</span><span>85%</span></div>
+                            <div class="skill-progress-bar"><div class="skill-progress violet-glow" style="width: 85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>SQL Fundamentals</span><span>80%</span></div>
+                            <div class="skill-progress-bar"><div class="skill-progress violet-glow" style="width: 80%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>MySQL Database</span><span>75%</span></div>
+                            <div class="skill-progress-bar"><div class="skill-progress violet-glow" style="width: 75%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>Data Structuring Concepts</span><span>78%</span></div>
+                            <div class="skill-progress-bar"><div class="skill-progress violet-glow" style="width: 78%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill Category 3: Tools & Workspace -->
+                <div class="glass-card skill-cat-card reveal delay-3">
+                    <div class="skill-cat-header">
+                        <i data-lucide="wrench" class="skill-cat-icon rose-text"></i>
+                        <h3>Tools & Workspace</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info"><span>Git Version Control</span><span>85%</span></div>
+                            <div class="skill-progress-bar"><div class="skill-progress rose-glow" style="width: 85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>GitHub</span><span>90%</span></div>
+                            <div class="skill-progress-bar"><div class="skill-progress rose-glow" style="width: 90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>VS Code Editor</span><span>95%</span></div>
+                            <div class="skill-progress-bar"><div class="skill-progress rose-glow" style="width: 95%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>Google AI Studio</span><span>88%</span></div>
+                            <div class="skill-progress-bar"><div class="skill-progress rose-glow" style="width: 88%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill Category 4: AI & Productivity -->
+                <div class="glass-card skill-cat-card reveal delay-4">
+                    <div class="skill-cat-header">
+                        <i data-lucide="sparkles" class="skill-cat-icon orange-text"></i>
+                        <h3>AI & Productivity</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info"><span>Prompt Engineering</span><span>92%</span></div>
+                            <div class="skill-progress-bar"><div class="skill-progress orange-glow" style="width: 92%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>AI Content Creation</span><span>90%</span></div>
+                            <div class="skill-progress-bar"><div class="skill-progress orange-glow" style="width: 90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>AI-Powered Workflows</span><span>88%</span></div>
+                            <div class="skill-progress-bar"><div class="skill-progress orange-glow" style="width: 88%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span>Automation Integration</span><span>80%</span></div>
+                            <div class="skill-progress-bar"><div class="skill-progress orange-glow" style="width: 80%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         EDUCATION & LEARNING JOURNEY TIMELINE
+         ========================================== -->
+    <section id="education" class="education-section">
+        <div class="container">
+            <div class="section-title-wrap reveal">
+                <span class="section-subtitle">Academic Background & Daily Focus</span>
+                <h2 class="section-title">Education & Journey</h2>
+            </div>
+
+            <div class="journey-grid">
+                <!-- Academic Education Column -->
+                <div class="education-timeline reveal-left">
+                    <h3 class="journey-column-title"><i data-lucide="graduation-cap" class="title-icon"></i> Academic Timeline</h3>
+                    
+                    <div class="timeline-container">
+                        <div class="timeline-line"></div>
+                        
+                        <div class="timeline-node glass-card">
+                            <div class="node-header">
+                                <span class="node-year">2024 – 2027</span>
+                                <span class="node-badge">Active</span>
+                            </div>
+                            <h4 class="node-degree">BCA (Bachelor of Computer Applications)</h4>
+                            <p class="node-institution">Lalit Narayan Mishra College of Business Management</p>
+                            <p class="node-info">Babasaheb Bhimrao Ambedkar Bihar University (BRABU)</p>
+                            <div class="node-performance">
+                                <span class="perf-metric">Current Grade:</span>
+                                <span class="perf-value">Grade A</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Learning Journey Checklist Column -->
+                <div class="learning-journey reveal-right">
+                    <h3 class="journey-column-title"><i data-lucide="book-open" class="title-icon"></i> Current Focus & Learning Path</h3>
+                    <p class="journey-meta-desc">Consistently updating knowledge parameters to build standard scalable web interfaces and systems.</p>
+
+                    <div class="journey-checklist">
+                        <div class="glass-card check-card">
+                            <i data-lucide="check-circle" class="check-icon checked"></i>
+                            <div>
+                                <h4>Advanced Web Development</h4>
+                                <p>Deep dive into responsive layout grids, responsive design frameworks, and semantic styling practices.</p>
+                            </div>
+                        </div>
+                        <div class="glass-card check-card">
+                            <i data-lucide="check-circle" class="check-icon checked"></i>
+                            <div>
+                                <h4>JavaScript Deep Mastery</h4>
+                                <p>Mastering core JS engines, asynchronous programming, APIs, CRUD handlers, and DOM optimization hooks.</p>
+                            </div>
+                        </div>
+                        <div class="glass-card check-card">
+                            <i data-lucide="check-circle" class="check-icon checked"></i>
+                            <div>
+                                <h4>React Framework Development</h4>
+                                <p>Understanding component lifecycle, state management (Hooks), component reusability, and dynamic SPAs.</p>
+                            </div>
+                        </div>
+                        <div class="glass-card check-card">
+                            <i data-lucide="check-circle" class="check-icon checked"></i>
+                            <div>
+                                <h4>Artificial Intelligence Applications</h4>
+                                <p>Building integrations with AI studios, automating tasks, and engineering scalable agent workflows.</p>
+                            </div>
+                        </div>
+                        <div class="glass-card check-card">
+                            <i data-lucide="check-circle" class="check-icon checked"></i>
+                            <div>
+                                <h4>Startup Foundation & Personal Branding</h4>
+                                <p>Translating programming outputs into software models. Nurturing tech networks on platforms like LinkedIn.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         PORTFOLIO PROJECTS GRID SECTION
+         ========================================== -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <div class="section-title-wrap reveal">
+                <span class="section-subtitle">A collection of what I build</span>
+                <h2 class="section-title">My Projects</h2>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div class="filter-wrapper reveal">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="javascript">JavaScript Apps</button>
+                <button class="filter-btn" data-filter="frontend">Frontend Layouts</button>
+                <button class="filter-btn" data-filter="systems">CRUD & Systems</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid">
+                <!-- Project 1: Portfolio -->
+                <div class="glass-card project-card reveal" data-category="frontend">
+                    <div class="project-header">
+                        <div class="project-tags">
+                            <span class="proj-tag">HTML5</span>
+                            <span class="proj-tag">CSS3</span>
+                            <span class="proj-tag">Vanilla JS</span>
+                        </div>
+                        <i data-lucide="folder-git" class="proj-header-icon"></i>
+                    </div>
+                    <h3 class="project-title">Interactive Portfolio Website</h3>
+                    <p class="project-desc">A premium, highly engaging dark portfolio showcasing professional projects, values, technical skills, and certificates with responsive CSS layout design.</p>
+                    <div class="project-actions">
+                        <a href="https://github.com/prakashcodex" target="_blank" class="proj-link"><i data-lucide="github"></i> Code</a>
+                        <a href="#hero" class="proj-link demo-link"><i data-lucide="external-link"></i> Live Demo</a>
+                    </div>
+                </div>
+
+                <!-- Project 2: To-Do App -->
+                <div class="glass-card project-card reveal" data-category="javascript">
+                    <div class="project-header">
+                        <div class="project-tags">
+                            <span class="proj-tag">JavaScript</span>
+                            <span class="proj-tag">Local Storage</span>
+                        </div>
+                        <i data-lucide="check-square" class="proj-header-icon"></i>
+                    </div>
+                    <h3 class="project-title">Modern To-Do List Application</h3>
+                    <p class="project-desc">High-performance task manager with client-side persistence, group categories, completion animations, and dynamic statistics tracking.</p>
+                    <div class="project-actions">
+                        <a href="https://github.com/prakashcodex" target="_blank" class="proj-link"><i data-lucide="github"></i> Code</a>
+                        <a href="#" class="proj-link demo-link"><i data-lucide="external-link"></i> Live Demo</a>
+                    </div>
+                </div>
+
+                <!-- Project 3: Weather App -->
+                <div class="glass-card project-card reveal" data-category="javascript">
+                    <div class="project-header">
+                        <div class="project-tags">
+                            <span class="proj-tag">OpenWeather API</span>
+                            <span class="proj-tag">ES6 Feeds</span>
+                        </div>
+                        <i data-lucide="cloud-sun" class="proj-header-icon"></i>
+                    </div>
+                    <h3 class="project-title">Real-Time Weather App</h3>
+                    <p class="project-desc">Dynamic weather dashboard fetching live parameters by city name. Includes sunrise timings, humidity parameters, and adaptive visual cards.</p>
+                    <div class="project-actions">
+                        <a href="https://github.com/prakashcodex" target="_blank" class="proj-link"><i data-lucide="github"></i> Code</a>
+                        <a href="#" class="proj-link demo-link"><i data-lucide="external-link"></i> Live Demo</a>
+                    </div>
+                </div>
+
+                <!-- Project 4: Calculator -->
+                <div class="glass-card project-card reveal" data-category="javascript">
+                    <div class="project-header">
+                        <div class="project-tags">
+                            <span class="proj-tag">DOM Logic</span>
+                            <span class="proj-tag">Glassmorphic UI</span>
+                        </div>
+                        <i data-lucide="calculator" class="proj-header-icon"></i>
+                    </div>
+                    <h3 class="project-title">Interactive JS Calculator</h3>
+                    <p class="project-desc">Fully featured mathematics tool with keyboard support, dark theme highlights, formula tracking, and highly responsive tactile interactions.</p>
+                    <div class="project-actions">
+                        <a href="https://github.com/prakashcodex" target="_blank" class="proj-link"><i data-lucide="github"></i> Code</a>
+                        <a href="#" class="proj-link demo-link"><i data-lucide="external-link"></i> Live Demo</a>
+                    </div>
+                </div>
+
+                <!-- Project 5: Notes App -->
+                <div class="glass-card project-card reveal" data-category="javascript">
+                    <div class="project-header">
+                        <div class="project-tags">
+                            <span class="proj-tag">CRUD</span>
+                            <span class="proj-tag">Markdown Support</span>
+                        </div>
+                        <i data-lucide="file-text" class="proj-header-icon"></i>
+                    </div>
+                    <h3 class="project-title">Secure Notes Application</h3>
+                    <p class="project-desc">Create, edit, organize, and delete complex rich text files inside browser databases. Features instant filtering search bars and tag grouping.</p>
+                    <div class="project-actions">
+                        <a href="https://github.com/prakashcodex" target="_blank" class="proj-link"><i data-lucide="github"></i> Code</a>
+                        <a href="#" class="proj-link demo-link"><i data-lucide="external-link"></i> Live Demo</a>
+                    </div>
+                </div>
+
+                <!-- Project 6: Landing Page -->
+                <div class="glass-card project-card reveal" data-category="frontend">
+                    <div class="project-header">
+                        <div class="project-tags">
+                            <span class="proj-tag">CSS Flex/Grid</span>
+                            <span class="proj-tag">Mobile First</span>
+                        </div>
+                        <i data-lucide="layout" class="proj-header-icon"></i>
+                    </div>
+                    <h3 class="project-title">Modern Business Landing Page</h3>
+                    <p class="project-desc">Extraordinary, SEO-friendly marketing web page built for product companies, packed with rich CSS animations and a optimized custom pricing table.</p>
+                    <div class="project-actions">
+                        <a href="https://github.com/prakashcodex" target="_blank" class="proj-link"><i data-lucide="github"></i> Code</a>
+                        <a href="#" class="proj-link demo-link"><i data-lucide="external-link"></i> Live Demo</a>
+                    </div>
+                </div>
+
+                <!-- Project 7: Student System -->
+                <div class="glass-card project-card reveal" data-category="systems">
+                    <div class="project-header">
+                        <div class="project-tags">
+                            <span class="proj-tag">MySQL</span>
+                            <span class="proj-tag">SQL DB</span>
+                            <span class="proj-tag">CRUD Logic</span>
+                        </div>
+                        <i data-lucide="database" class="proj-header-icon"></i>
+                    </div>
+                    <h3 class="project-title">Student Management System</h3>
+                    <p class="project-desc">Standard desktop business application allowing school systems to manage student enrollments, edit grades, index records, and execute custom queries.</p>
+                    <div class="project-actions">
+                        <a href="https://github.com/prakashcodex" target="_blank" class="proj-link"><i data-lucide="github"></i> Code</a>
+                        <a href="#" class="proj-link demo-link"><i data-lucide="external-link"></i> Live Demo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         CERTIFICATIONS & ACHIEVEMENTS SECTION
+         ========================================== -->
+    <section id="achievements" class="achievements-section">
+        <div class="container">
+            <div class="section-title-wrap reveal">
+                <span class="section-subtitle">Proof of merit & active participation</span>
+                <h2 class="section-title">Certifications & Achievements</h2>
+            </div>
+
+            <div class="achievements-grid">
+                <!-- Achievement 1 -->
+                <div class="glass-card achievement-card reveal delay-1">
+                    <div class="badge-ring violet-glow">
+                        <i data-lucide="award" class="achieve-icon"></i>
+                    </div>
+                    <h3>Top Prompt Creator</h3>
+                    <span class="achieve-meta">Pitch Night Edition</span>
+                    <p>Awarded for excellence in constructing highly creative and efficient generative prompt logic for technological startups.</p>
+                </div>
+
+                <!-- Achievement 2 -->
+                <div class="glass-card achievement-card reveal delay-2">
+                    <div class="badge-ring cyan-glow">
+                        <i data-lucide="trophy" class="achieve-icon"></i>
+                    </div>
+                    <h3>1st Position</h3>
+                    <span class="achieve-meta">College Hackathon Competition</span>
+                    <p>Secured first place for rapidly developing a modern, responsive web application targeting immediate community challenges.</p>
+                </div>
+
+                <!-- Achievement 3 -->
+                <div class="glass-card achievement-card reveal delay-3">
+                    <div class="badge-ring orange-glow">
+                        <i data-lucide="award" class="achieve-icon"></i>
+                    </div>
+                    <h3>Google Attendance</h3>
+                    <span class="achieve-meta">Technology & Innovation Session</span>
+                    <p>Participated in developer conferences focused on standard browser optimization, cloud ecosystems, and emerging developer APIs.</p>
+                </div>
+
+                <!-- Achievement 4 -->
+                <div class="glass-card achievement-card reveal delay-4">
+                    <div class="badge-ring pink-glow">
+                        <i data-lucide="briefcase" class="achieve-icon"></i>
+                    </div>
+                    <h3>Startup Workshop</h3>
+                    <span class="achieve-meta">3-Day Intensive Program</span>
+                    <p>Acquired vital business insights regarding customer validation, pricing models, minimum viable products, and tech scaling.</p>
+                </div>
+
+                <!-- Achievement 5 -->
+                <div class="glass-card achievement-card reveal delay-5">
+                    <div class="badge-ring green-glow">
+                        <i data-lucide="network" class="achieve-icon"></i>
+                    </div>
+                    <h3>Technology Sessions</h3>
+                    <span class="achieve-meta">Innovation Programs</span>
+                    <p>Consistently attended seminars analyzing Web 3, Artificial Intelligence, modern database schemas, and prompt designs.</p>
+                </div>
+
+                <!-- Achievement 6 -->
+                <div class="glass-card achievement-card reveal delay-6">
+                    <div class="badge-ring gold-glow">
+                        <i data-lucide="certificate" class="achieve-icon"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <span class="achieve-meta">Learning Programs</span>
+                    <p>Successfully completed advanced frontend curricula mapping HTML5 semantic structuring, vanilla JS optimization, and responsive design layouts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         GOALS & WHY WORK WITH ME SECTION
+         ========================================== -->
+    <section id="goals" class="goals-section">
+        <div class="container">
+            <div class="section-title-wrap reveal">
+                <span class="section-subtitle">Long-term vision & capabilities</span>
+                <h2 class="section-title">My Goals & Strengths</h2>
+            </div>
+
+            <div class="goals-grid">
+                <!-- Goals Dashboard Left Card -->
+                <div class="glass-card goals-card reveal-left">
+                    <h3 class="card-header-title"><i data-lucide="target" class="cyan-text"></i> Future Roadmap</h3>
+                    
+                    <div class="goals-sub-split">
+                        <!-- Short Term -->
+                        <div class="goals-list-wrap">
+                            <h4>Short-Term Goals</h4>
+                            <ul class="goals-list">
+                                <li><i data-lucide="target" class="list-bullet-icon"></i> Build 50+ diverse web applications</li>
+                                <li><i data-lucide="target" class="list-bullet-icon"></i> Secure a modern web development internship</li>
+                                <li><i data-lucide="target" class="list-bullet-icon"></i> Scale LinkedIn network and brand presence</li>
+                                <li><i data-lucide="target" class="list-bullet-icon"></i> Deeply master React & production AI APIs</li>
+                            </ul>
+                        </div>
+
+                        <!-- Long Term -->
+                        <div class="goals-list-wrap">
+                            <h4>Long-Term Goals</h4>
+                            <ul class="goals-list">
+                                <li><i data-lucide="globe" class="list-bullet-icon-alt"></i> Launch a self-sustaining software company</li>
+                                <li><i data-lucide="globe" class="list-bullet-icon-alt"></i> Build and deploy AI-driven consumer products</li>
+                                <li><i data-lucide="globe" class="list-bullet-icon-alt"></i> Scale robust digital platforms globally</li>
+                                <li><i data-lucide="globe" class="list-bullet-icon-alt"></i> Empower local tech ecosystems in India</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Why Work With Me Right Card -->
+                <div class="glass-card strengths-card reveal-right">
+                    <h3 class="card-header-title"><i data-lucide="sparkles" class="violet-text"></i> Why Work With Me?</h3>
+                    <p class="strengths-desc">I bring strong engineering discipline, continuous growth loops, and a professional work ethic to any engineering team.</p>
+
+                    <div class="strengths-list-grid">
+                        <div class="strength-pill"><i data-lucide="check" class="pill-check"></i> Fast Learner</div>
+                        <div class="strength-pill"><i data-lucide="check" class="pill-check"></i> Strong Work Ethic</div>
+                        <div class="strength-pill"><i data-lucide="check" class="pill-check"></i> Problem Solver</div>
+                        <div class="strength-pill"><i data-lucide="check" class="pill-check"></i> Consistent Builder</div>
+                        <div class="strength-pill"><i data-lucide="check" class="pill-check"></i> Passionate About Tech</div>
+                        <div class="strength-pill"><i data-lucide="check" class="pill-check"></i> Open to Feedback</div>
+                        <div class="strength-pill"><i data-lucide="check" class="pill-check"></i> Growth Mindset</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         CONTACT FORM SECTION (NETLIFY BINDING)
+         ========================================== -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-title-wrap reveal">
+                <span class="section-subtitle">Get in touch today</span>
+                <h2 class="section-title">Connect With Me</h2>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Info cards column -->
+                <div class="contact-info-column reveal-left">
+                    <h3 class="contact-col-title">Let's build something epic together</h3>
+                    <p class="contact-col-desc">Have an upcoming role, an interesting freelance task, or a tech startup idea? Drop me a direct message! I'm active and open to discussing collaborations.</p>
+
+                    <div class="contact-cards-stack">
+                        <!-- Email Card -->
+                        <a href="mailto:prakashcodex@gmail.com" class="glass-card contact-detail-card">
+                            <div class="contact-card-icon-wrap violet-glow">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div class="contact-card-details">
+                                <span>Email Me</span>
+                                <strong>prakashcodex@gmail.com</strong>
+                            </div>
+                        </a>
+
+                        <!-- Phone Card -->
+                        <a href="tel:+918766329759" class="glass-card contact-detail-card">
+                            <div class="contact-card-icon-wrap cyan-glow">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div class="contact-card-details">
+                                <span>Call / Mobile</span>
+                                <strong>+91 8766329759</strong>
+                            </div>
+                        </a>
+
+                        <!-- Location Card -->
+                        <div class="glass-card contact-detail-card">
+                            <div class="contact-card-icon-wrap green-glow">
+                                <i data-lucide="map-pin"></i>
+                            </div>
+                            <div class="contact-card-details">
+                                <span>Based In</span>
+                                <strong>Bihar, India</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Media Matrix -->
+                    <div class="social-medias-wrapper">
+                        <h4>Find Me On Digital Platforms</h4>
+                        <div class="social-icons-row">
+                            <a href="https://www.linkedin.com/in/prakash-kumar-0a282b36a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="btn-icon" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                            <a href="https://github.com/prakashcodex" target="_blank" class="btn-icon" aria-label="GitHub"><i data-lucide="github"></i></a>
+                            <a href="https://www.instagram.com/mr.prakax#/" target="_blank" class="btn-icon" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Card Column -->
+                <div class="contact-form-column reveal-right">
+                    <div class="glass-card form-outer-wrapper">
+                        <h3 class="form-title">Send A Message</h3>
+                        
+                        <!-- Dynamic JavaScript success/error alert -->
+                        <div id="form-feedback" class="form-feedback" style="display: none;"></div>
+
+                        <!-- NETLIFY COMPLIANT HTML5 FORM -->
+                        <form name="contact" method="POST" data-netlify="true" id="portfolio-contact-form">
+                            <!-- Hidden netlify controller inputs -->
+                            <input type="hidden" name="form-name" value="contact">
+
+                            <div class="form-group-row">
+                                <div class="form-input-group">
+                                    <label for="form-name-input">Full Name</label>
+                                    <input type="text" name="name" id="form-name-input" placeholder="e.g. John Doe" required class="glass-input">
+                                </div>
+                                <div class="form-input-group">
+                                    <label for="form-email-input">Email Address</label>
+                                    <input type="email" name="email" id="form-email-input" placeholder="e.g. name@domain.com" required class="glass-input">
+                                </div>
+                            </div>
+
+                            <div class="form-input-group">
+                                <label for="form-subject-input">Subject</label>
+                                <input type="text" name="subject" id="form-subject-input" placeholder="What is this regarding?" required class="glass-input">
+                            </div>
+
+                            <div class="form-input-group">
+                                <label for="form-message-input">Message Details</label>
+                                <textarea name="message" id="form-message-input" rows="5" placeholder="Write details here..." required class="glass-input glass-textarea"></textarea>
+                            </div>
+
+                            <!-- Form verification spam blocker (optional honeypot) -->
+                            <div class="form-captcha-wrap" style="display:none">
+                                <label>Don't fill this out: <input name="bot-field"></label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span class="btn-submit-text">Send Message</span>
+                                <i data-lucide="send" class="btn-submit-icon"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         FOOTER
+         ========================================== -->
+    <footer class="footer-wrap">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#hero" class="brand-logo">
+                    <span class="logo-bracket">&lt;</span> Prakash <span class="logo-accent">Codex</span> <span class="logo-bracket">/&gt;</span>
+                </a>
+                <p>Nurturing a development mindset. Crafting premium, functional interfaces.</p>
+            </div>
+            
+            <div class="footer-links">
+                <ul class="footer-nav">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#education">Timeline</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 Prakash Kumar. All rights reserved. Designed for Netlify.</p>
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/in/prakash-kumar-0a282b36a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                    <a href="https://github.com/prakashcodex" target="_blank" aria-label="GitHub"><i data-lucide="github"></i></a>
+                    <a href="https://www.instagram.com/mr.prakax#/" target="_blank" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         FLOATING WHATSAPP CTA WIDGET
+         ========================================== -->
+    <a href="https://wa.me/918766329759?text=i%20want%20website%20for%20my%20businss%20whats%20your%20pricing" target="_blank" class="whatsapp-floating-widget" aria-label="Chat on WhatsApp">
+        <svg class="whatsapp-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="28" height="28">
+            <path fill="#ffffff" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+        </svg>
+        <span class="whatsapp-badge-ping"></span>
+    </a>
+
+    <!-- Initialization Script -->
+    <script src="script.js"></script>
+</body>
+</html>
